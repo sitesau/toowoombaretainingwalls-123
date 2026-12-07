@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1137,
+  "structure": "umbrella",
+  "slug": "toowoombaretainingwalls-123",
+  "project": "retaining-wall-builders-toowoomba-before-you-start-8dfb4646f80c",
+  "parent_t1_ref": "toowoombaretainingwalls-161",
+  "node_role": "feeder",
+  "money_target": "toowoombaretainingwalls.com.au",
+  "primary_kw": "retaining wall builders toowoomba before you start",
+  "intended_url": "https://sitesau.github.io/toowoombaretainingwalls-123/",
+  "tier": "T2",
+  "writeback_nonce": "049f9bed270e35ea",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/retaining-wall-builders-toowoomba-myths-7783cca30534921bedaa42e/",
+      "anchor": "more on retaining wall builders toowoomba myths",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
